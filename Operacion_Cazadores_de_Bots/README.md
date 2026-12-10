@@ -61,10 +61,8 @@ cd Etapa1_Limpieza_Auditoria && jupyter nbconvert --to notebook --execute --inpl
 ```
 
 - **Etapa 1:** reproduce exactamente los archivos limpios y termina con 🟢 LUZ VERDE.
-- **Etapa 2:** la Caja Negra es una `LogisticRegression(max_iter=300)` sin escalamiento que
-  no alcanza a converger, así que el CV local cambia un poco según la versión de
-  scikit-learn. En el entorno original (Colab) dio **0.6844 (± 0.0239)**, que es el valor del
-  reporte. Con scikit-learn 1.8 da 0.6786 (± 0.0278).
+- **Etapa 2:** el notebook da un CV local de **0.6786 (± 0.0278)** con 26 features
+  (igual con scikit-learn 1.6 y 1.8) y genera `submission_p2.csv` (120 bots, 180 humanos).
 - **Etapa 3:** reproduce exactamente `submission_p3.csv` y el veredicto del simulador
   (*intervención quirúrgica óptima*).
 
